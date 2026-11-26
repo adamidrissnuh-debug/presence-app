@@ -1,9 +1,10 @@
 {
-  "versionCode": 70006,
-  "versionName": "7.0.6",
-  "sha256": "e1e54f96e786fdd5c39e8afc82d7580f95b674d63b3747bafb031953eed8d552",
-  "taille": 40819576,
+  "versionCode": 70100,
+  "versionName": "7.1.0",
+  "sha256": "d1c42b7bab743cf555166d4846a75c34442d516ad0d9f2e2970143df1f23d0bc",
+  "taille": 40920676,
   "nouveautes": [
-    "TikTok : la barre du bas reste visible sous le voile (messages, notifications, profil)"
+    "Le soleil sur l'accueil : l'aube, le lever, les UV, le coucher et la nuit, avec ce que chaque moment fait au corps.",
+    "Touche-le : les heures du jour d'après ta ville, calculées sur ton téléphone, et pour chaque moment des conseils tirés d'études nommées."
   ]
 }
