@@ -1,10 +1,9 @@
 {
-  "versionCode": 70101,
-  "versionName": "7.1.1",
-  "sha256": "a75c66158e64cb7640f06e8f1f1f163651217136017317ad061db74735242449",
-  "taille": 40922292,
+  "versionCode": 70102,
+  "versionName": "7.1.2",
+  "sha256": "aa53b3dc4b3358e486963440bf500144bc84c12579325ad00edd4712df54d9b4",
+  "taille": 40921960,
   "nouveautes": [
-    "Le soleil : l'heure des UVB est toujours donnée, même les jours où ils sont faibles",
-    "Les conseils : dehors, les yeux et la peau à la lumière, plutôt que derrière une vitre"
+    "Le soleil : conseils simplifiés"
   ]
 }
