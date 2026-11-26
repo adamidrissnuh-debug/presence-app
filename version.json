@@ -1,10 +1,10 @@
 {
-  "versionCode": 70100,
-  "versionName": "7.1.0",
-  "sha256": "d1c42b7bab743cf555166d4846a75c34442d516ad0d9f2e2970143df1f23d0bc",
-  "taille": 40920676,
+  "versionCode": 70101,
+  "versionName": "7.1.1",
+  "sha256": "a75c66158e64cb7640f06e8f1f1f163651217136017317ad061db74735242449",
+  "taille": 40922292,
   "nouveautes": [
-    "Le soleil sur l'accueil : l'aube, le lever, les UV, le coucher et la nuit, avec ce que chaque moment fait au corps.",
-    "Touche-le : les heures du jour d'après ta ville, calculées sur ton téléphone, et pour chaque moment des conseils tirés d'études nommées."
+    "Le soleil : l'heure des UVB est toujours donnée, même les jours où ils sont faibles",
+    "Les conseils : dehors, les yeux et la peau à la lumière, plutôt que derrière une vitre"
   ]
 }
