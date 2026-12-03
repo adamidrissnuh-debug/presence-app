@@ -1,9 +1,10 @@
 {
-  "versionCode": 70600,
-  "versionName": "7.6.0",
-  "sha256": "67980a0cd9bc2969ebc2af6f8b51be5109ff8226af996ee2a93a72b38fcfeea2",
-  "taille": 42336035,
+  "versionCode": 70700,
+  "versionName": "7.7.0",
+  "sha256": "6c0b5d5df6af9c29fd3d8694aa14681b0a11ec7a5dfbb7caee03518ba1f51385",
+  "taille": 42608375,
   "nouveautes": [
-    "Chaque cachette de l'accueil s'ouvre et se referme à sa façon : la fontaine porte tes apps, le livre tourne sa page, les lanternes s'allument… Touche l'objet du décor pour voir."
+    "Pause active sur YouTube : quand tu changes de vidéo, avances de plus de 30 secondes ou zappes, un court défi pour le cerveau s'affiche (calcul, mémoire, logique…). Il s'adapte à ton niveau. Réglages dans Ma protection.",
+    "Défis pour le cerveau : 9 sortes de défis à faire quand tu veux, depuis « Tu vas faire quoi ? », Ma journée ou les Activités. Ta progression est dans Ma semaine."
   ]
 }
