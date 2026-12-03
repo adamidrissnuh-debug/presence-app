@@ -1,11 +1,10 @@
 {
-  "versionCode": 70200,
-  "versionName": "7.2.0",
-  "sha256": "9ea5ef243b41e9be205e6a0128b77ed9f58ba019e446901f799a29369c12b845",
-  "taille": 39110129,
+  "versionCode": 70300,
+  "versionName": "7.3.0",
+  "sha256": "6915487ed407cf4db363308edef919a2edbe99ce23d643eb5132a7242293219a",
+  "taille": 41168571,
   "nouveautes": [
-    "6 nouveaux univers : le Tapis, le Bleu de Prusse, l'Herbier, le Carnet d'aquarelle, le Point de croix et le Port en linogravure.",
-    "Chaque univers a sa police, ses cartes, son soleil et sa lune.",
-    "Des décors plus beaux dès le matin ; le Hameau des braises, le Vitrail et le Marché aux lanternes redessinés."
+    "6 univers « Grands paysages » peints : le Château dans la brume, la Maison sur la falaise, la Mecque, le Monde suspendu, les Herbes d'or et la Colline au grand arbre.",
+    "Un soleil et une lune plus lumineux, qui s'animent un instant quand tu les touches."
   ]
 }
