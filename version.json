@@ -1,11 +1,11 @@
 {
-  "versionCode": 70400,
-  "versionName": "7.4.0",
-  "sha256": "f2b9375cf2321a417111330373441c62e9349508a1aec0b62e5deb0d4cfb1b47",
-  "taille": 41390011,
+  "versionCode": 70500,
+  "versionName": "7.5.0",
+  "sha256": "ba5611238792f17f2ff6988e949ecbe64686467076aa57461d608a2c550b8a95",
+  "taille": 42303407,
   "nouveautes": [
-    "Après « Tu as fait quoi ? », un petit « Noté » et ton journal loin de l'écran, jour par jour, que tu peux corriger.",
-    "Une seule « Ma semaine » : une phrase, tes 7 jours, ta vie loin de l'écran et une idée à lancer.",
-    "Des réglages rangés en six lieux (Ma protection, Mon accueil, Ma pratique, Mes proches, Langue et texte, Avancé), un accueil plus calme et des textes jamais coupés."
+    "Ton univers habille maintenant tout Présence : réglages, Ma journée, pause, écran verrouillé, soleil, lune et widget, avec sa police, ses cartes et ses couleurs.",
+    "Une nouvelle présentation en six écrans, avec de vraies illustrations. Tu peux la revoir avec « Revoir l'accueil de Présence ».",
+    "Les couleurs de chaque univers sont vérifiées pour rester faciles à lire, de jour comme de nuit."
   ]
 }
