@@ -1,10 +1,11 @@
 {
-  "versionCode": 70302,
-  "versionName": "7.3.2",
-  "sha256": "656353610b58d45a7ab60d79e777e939a8bb8ae0d7709051903fe691ddfff8d9",
-  "taille": 41191199,
+  "versionCode": 70400,
+  "versionName": "7.4.0",
+  "sha256": "f2b9375cf2321a417111330373441c62e9349508a1aec0b62e5deb0d4cfb1b47",
+  "taille": 41390011,
   "nouveautes": [
-    "Les widgets se déplacent de nouveau sur l'accueil, même dans les Grands paysages.",
-    "Le soleil et la lune ne se cachent plus derrière un widget ou une écriture : ils prennent une place libre du ciel."
+    "Après « Tu as fait quoi ? », un petit « Noté » et ton journal loin de l'écran, jour par jour, que tu peux corriger.",
+    "Une seule « Ma semaine » : une phrase, tes 7 jours, ta vie loin de l'écran et une idée à lancer.",
+    "Des réglages rangés en six lieux (Ma protection, Mon accueil, Ma pratique, Mes proches, Langue et texte, Avancé), un accueil plus calme et des textes jamais coupés."
   ]
 }
