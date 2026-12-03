@@ -1,9 +1,11 @@
 {
-  "versionCode": 70102,
-  "versionName": "7.1.2",
-  "sha256": "aa53b3dc4b3358e486963440bf500144bc84c12579325ad00edd4712df54d9b4",
-  "taille": 40921960,
+  "versionCode": 70200,
+  "versionName": "7.2.0",
+  "sha256": "9ea5ef243b41e9be205e6a0128b77ed9f58ba019e446901f799a29369c12b845",
+  "taille": 39110129,
   "nouveautes": [
-    "Le soleil : conseils simplifiés"
+    "6 nouveaux univers : le Tapis, le Bleu de Prusse, l'Herbier, le Carnet d'aquarelle, le Point de croix et le Port en linogravure.",
+    "Chaque univers a sa police, ses cartes, son soleil et sa lune.",
+    "Des décors plus beaux dès le matin ; le Hameau des braises, le Vitrail et le Marché aux lanternes redessinés."
   ]
 }
