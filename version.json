@@ -1,11 +1,9 @@
 {
-  "versionCode": 70500,
-  "versionName": "7.5.0",
-  "sha256": "ba5611238792f17f2ff6988e949ecbe64686467076aa57461d608a2c550b8a95",
-  "taille": 42303407,
+  "versionCode": 70600,
+  "versionName": "7.6.0",
+  "sha256": "67980a0cd9bc2969ebc2af6f8b51be5109ff8226af996ee2a93a72b38fcfeea2",
+  "taille": 42336035,
   "nouveautes": [
-    "Ton univers habille maintenant tout Présence : réglages, Ma journée, pause, écran verrouillé, soleil, lune et widget, avec sa police, ses cartes et ses couleurs.",
-    "Une nouvelle présentation en six écrans, avec de vraies illustrations. Tu peux la revoir avec « Revoir l'accueil de Présence ».",
-    "Les couleurs de chaque univers sont vérifiées pour rester faciles à lire, de jour comme de nuit."
+    "Chaque cachette de l'accueil s'ouvre et se referme à sa façon : la fontaine porte tes apps, le livre tourne sa page, les lanternes s'allument… Touche l'objet du décor pour voir."
   ]
 }
