@@ -1,11 +1,10 @@
 {
-  "versionCode": 70800,
-  "versionName": "7.8.0",
-  "sha256": "80a79bd670d782baea8054eec32cdbd93f3e6549160c497aae07756938ab66c7",
-  "taille": 43317082,
+  "versionCode": 70900,
+  "versionName": "7.9.0",
+  "sha256": "6f16b8cf10c8206c26a10d654be6d26f19b72e236a1dfbc933676b2e77cfbf6c",
+  "taille": 43324558,
   "nouveautes": [
-    "Avec la spiritualité Islam, l'accueil montre le dhikr du moment : réveil, matin, après la prière, soir, avant de dormir, vendredi… Touche-le pour voir quoi dire, avec un compteur. Aussi « Un dhikr plutôt ? » sur la pause et pendant un focus.",
-    "Avant une app protégée, tu choisis 5, 10 ou 15 minutes. À la fin, l'écran passe doucement en gris et propose de fermer. Et la pause s'allonge avec les ouvertures du jour, jusqu'à 20 secondes.",
-    "Laisse passer l'envie : une chose simple à faire tout de suite (s'étirer, boire de l'eau, ouvrir la fenêtre…) pendant 2 minutes, puis tu décides."
+    "Une finition plus soignée : les mêmes boutons, les mêmes titres et la même façon d'écrire l'heure partout, aux couleurs de ton univers. Les animations sont plus légères.",
+    "Les noms des sourates et des invocations ne sont plus jamais coupés, même en grand texte, et leur écriture française est la même partout (Al-Ikhlâs, An-Nâs…)."
   ]
 }
