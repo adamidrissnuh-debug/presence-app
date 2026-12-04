@@ -1,10 +1,11 @@
 {
-  "versionCode": 70700,
-  "versionName": "7.7.0",
-  "sha256": "6c0b5d5df6af9c29fd3d8694aa14681b0a11ec7a5dfbb7caee03518ba1f51385",
-  "taille": 42608375,
+  "versionCode": 70800,
+  "versionName": "7.8.0",
+  "sha256": "80a79bd670d782baea8054eec32cdbd93f3e6549160c497aae07756938ab66c7",
+  "taille": 43317082,
   "nouveautes": [
-    "Pause active sur YouTube : quand tu changes de vidéo, avances de plus de 30 secondes ou zappes, un court défi pour le cerveau s'affiche (calcul, mémoire, logique…). Il s'adapte à ton niveau. Réglages dans Ma protection.",
-    "Défis pour le cerveau : 9 sortes de défis à faire quand tu veux, depuis « Tu vas faire quoi ? », Ma journée ou les Activités. Ta progression est dans Ma semaine."
+    "Avec la spiritualité Islam, l'accueil montre le dhikr du moment : réveil, matin, après la prière, soir, avant de dormir, vendredi… Touche-le pour voir quoi dire, avec un compteur. Aussi « Un dhikr plutôt ? » sur la pause et pendant un focus.",
+    "Avant une app protégée, tu choisis 5, 10 ou 15 minutes. À la fin, l'écran passe doucement en gris et propose de fermer. Et la pause s'allonge avec les ouvertures du jour, jusqu'à 20 secondes.",
+    "Laisse passer l'envie : une chose simple à faire tout de suite (s'étirer, boire de l'eau, ouvrir la fenêtre…) pendant 2 minutes, puis tu décides."
   ]
 }
