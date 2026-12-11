@@ -1,10 +1,11 @@
 {
-  "versionCode": 70900,
-  "versionName": "7.9.0",
-  "sha256": "6f16b8cf10c8206c26a10d654be6d26f19b72e236a1dfbc933676b2e77cfbf6c",
-  "taille": 43324558,
+  "versionCode": 80000,
+  "versionName": "8.0.0",
+  "sha256": "f38768d76600015524cde6855537cba85fc4a1010dcb24725d834803d4f8e578",
+  "taille": 43342690,
   "nouveautes": [
-    "Une finition plus soignée : les mêmes boutons, les mêmes titres et la même façon d'écrire l'heure partout, aux couleurs de ton univers. Les animations sont plus légères.",
-    "Les noms des sourates et des invocations ne sont plus jamais coupés, même en grand texte, et leur écriture française est la même partout (Al-Ikhlâs, An-Nâs…)."
+    "Présence a un nouveau visage : un accueil plus calme avec une seule carte « Le moment », partout les mêmes boutons, les mêmes titres, des textes plus courts. La nuit, le bouton « Dormir » verrouille le téléphone.",
+    "Instagram : quand tu fais défiler les reels du fil, un rideau opaque couvre la vidéo pendant le mouvement, puis la carte se repose dessus. Le texte et les boutons restent visibles.",
+    "Le cache des stories ne saute plus quand on appuie sur le bouton du volume."
   ]
 }
