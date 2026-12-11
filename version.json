@@ -1,11 +1,9 @@
 {
-  "versionCode": 80000,
-  "versionName": "8.0.0",
-  "sha256": "f38768d76600015524cde6855537cba85fc4a1010dcb24725d834803d4f8e578",
-  "taille": 43342690,
+  "versionCode": 80001,
+  "versionName": "8.0.1",
+  "sha256": "5fe90aa36525ecce5fddb060e6f84bb6d6b5bff78e29533699306f33ddd2ba81",
+  "taille": 43343846,
   "nouveautes": [
-    "Présence a un nouveau visage : un accueil plus calme avec une seule carte « Le moment », partout les mêmes boutons, les mêmes titres, des textes plus courts. La nuit, le bouton « Dormir » verrouille le téléphone.",
-    "Instagram : quand tu fais défiler les reels du fil, un rideau opaque couvre la vidéo pendant le mouvement, puis la carte se repose dessus. Le texte et les boutons restent visibles.",
-    "Le cache des stories ne saute plus quand on appuie sur le bouton du volume."
+    "Instagram : le cache des reels du fil ne s'enlève plus tout seul à l'arrêt, et le rideau ne couvre plus la légende ni les commentaires quand le fil ne bouge pas."
   ]
 }
