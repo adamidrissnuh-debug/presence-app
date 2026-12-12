@@ -1,9 +1,10 @@
 {
-  "versionCode": 80001,
-  "versionName": "8.0.1",
-  "sha256": "5fe90aa36525ecce5fddb060e6f84bb6d6b5bff78e29533699306f33ddd2ba81",
-  "taille": 43343846,
+  "versionCode": 80100,
+  "versionName": "8.1.0",
+  "sha256": "7532017ad94e958f88a4f49dbf4318f7ebac4c2e2d8cc25f47a13ba2260301d4",
+  "taille": 43394778,
   "nouveautes": [
-    "Instagram : le cache des reels du fil ne s'enlève plus tout seul à l'arrêt, et le rideau ne couvre plus la légende ni les commentaires quand le fil ne bouge pas."
+    "Touche le soleil : une carte colorée montre sa course, avec le début et la fin des UVB marqués sur l'arc, et dessous tous les moments de la journée avec leur heure de début et de fin.",
+    "Touche la lune : sa vraie phase, son lever et son coucher sur un ciel étoilé, et les quatre prochaines phases d'un coup d'œil."
   ]
 }
