@@ -1,10 +1,10 @@
 {
-  "versionCode": 80100,
-  "versionName": "8.1.0",
-  "sha256": "7532017ad94e958f88a4f49dbf4318f7ebac4c2e2d8cc25f47a13ba2260301d4",
-  "taille": 43394778,
+  "versionCode": 80200,
+  "versionName": "8.2.0",
+  "sha256": "63b902cf99c7701c357f0e736bbf345ea497d21cb30652970b7bf187cb6d015b",
+  "taille": 43723566,
   "nouveautes": [
-    "Touche le soleil : une carte colorée montre sa course, avec le début et la fin des UVB marqués sur l'arc, et dessous tous les moments de la journée avec leur heure de début et de fin.",
-    "Touche la lune : sa vraie phase, son lever et son coucher sur un ciel étoilé, et les quatre prochaines phases d'un coup d'œil."
+    "Nouveau : « Mes objectifs ». Choisis un modèle (moins de sucre, sport, lecture…), coche chaque jour, et suis ta progression en direct sur l'accueil.",
+    "Touche « Pourquoi ? » sur un objectif : des études sérieuses, avec leur source, sur ce que tu évites et ce que tu gagnes."
   ]
 }
