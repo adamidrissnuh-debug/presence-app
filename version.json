@@ -1,10 +1,9 @@
 {
-  "versionCode": 80200,
-  "versionName": "8.2.0",
-  "sha256": "63b902cf99c7701c357f0e736bbf345ea497d21cb30652970b7bf187cb6d015b",
-  "taille": 43723566,
+  "versionCode": 80300,
+  "versionName": "8.3.0",
+  "sha256": "3a60b8f65ee394f09b53e31ef7c3af4d9c377b3db0bcec5529bd913044228ac0",
+  "taille": 43754230,
   "nouveautes": [
-    "Nouveau : « Mes objectifs ». Choisis un modèle (moins de sucre, sport, lecture…), coche chaque jour, et suis ta progression en direct sur l'accueil.",
-    "Touche « Pourquoi ? » sur un objectif : des études sérieuses, avec leur source, sur ce que tu évites et ce que tu gagnes."
+    "Nouveau : « Mon fond d'écran ». Choisis une image de ta galerie (ou enregistrée depuis Pinterest) : les couleurs de Présence s'y adaptent, et elle reste sur ton téléphone."
   ]
 }
