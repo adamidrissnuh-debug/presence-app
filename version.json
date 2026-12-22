@@ -1,11 +1,11 @@
 {
-  "versionCode": 80501,
-  "versionName": "8.5.1",
-  "sha256": "e55bf123f0d8b8836579275e68683a6fd36bf14c96b59c84445faba2475e7f97",
-  "taille": 48007837,
+  "versionCode": 80502,
+  "versionName": "8.5.2",
+  "sha256": "2fed99b9dca1a744dbb8094f5347594a39e1a6cf4aaa70470a409d6cce6c2b2f",
+  "taille": 48010629,
   "nouveautes": [
-    "Le soleil : l'hiver aussi, l'heure de début et de fin des UVB (faibles)",
-    "Mise à jour : si Android ne répond pas, un bouton « Installer avec Android » prend le relais",
-    "Écran verrouillé : les notifications de Présence ne montrent plus leur contenu, et un réglage aide à cacher celui des autres apps"
+    "Temps loin du téléphone : il compte dès que l'écran est verrouillé, la nuit comprise ; dès que tu déverrouilles, c'est du temps d'écran",
+    "Le même chiffre partout : accueil, Ma journée, Ma semaine, cercle, widget",
+    "Changement d'heure, premier jour et coup d'œil à l'écran verrouillé : calculs corrigés"
   ]
 }
