@@ -1,9 +1,10 @@
 {
-  "versionCode": 80300,
-  "versionName": "8.3.0",
-  "sha256": "3a60b8f65ee394f09b53e31ef7c3af4d9c377b3db0bcec5529bd913044228ac0",
-  "taille": 43754230,
+  "versionCode": 80301,
+  "versionName": "8.3.1",
+  "sha256": "a009592ded5cac0ea434c39de79dea3008c14fa58e81f753b25af4202d42b42e",
+  "taille": 43187995,
   "nouveautes": [
-    "Nouveau : « Mon fond d'écran ». Choisis une image de ta galerie (ou enregistrée depuis Pinterest) : les couleurs de Présence s'y adaptent, et elle reste sur ton téléphone."
+    "Défis : chaque épreuve montre d'abord sa consigne, le chrono ne part qu'à « C'est parti »",
+    "YouTube : le défi du zapping arrive tout de suite, même en plein écran"
   ]
 }
