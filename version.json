@@ -1,10 +1,12 @@
 {
-  "versionCode": 80400,
-  "versionName": "8.4.0",
-  "sha256": "25f0320b05d2d1f2a28db9f9258fa029565b7d27dcb614938004b1c7a247313a",
-  "taille": 47278251,
+  "versionCode": 80500,
+  "versionName": "8.5.0",
+  "sha256": "8a647b2fca4313aaa29c43bce482b51876d27e4f5de36c6f845ebb28786ea057",
+  "taille": 47963765,
   "nouveautes": [
-    "Tes paysages, nets en plein écran, jusque sur l'écran verrouillé",
-    "Premier lancement : tes paysages remplacent les illustrations"
+    "Nouvelle allure dans toute l'app : écritures soignées, plus de calme, un seul bouton doré par écran",
+    "Accueil : tes apps rangées dans le nichoir, le lever et le coucher du soleil sous l'heure",
+    "Écran verrouillé et premier lancement refaits ; « Ta semaine, racontée » dans Ma semaine",
+    "Défis : une seule page de consigne, et ils tiennent aussi en paysage"
   ]
 }
