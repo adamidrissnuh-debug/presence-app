@@ -1,12 +1,11 @@
 {
-  "versionCode": 80500,
-  "versionName": "8.5.0",
-  "sha256": "8a647b2fca4313aaa29c43bce482b51876d27e4f5de36c6f845ebb28786ea057",
-  "taille": 47963765,
+  "versionCode": 80501,
+  "versionName": "8.5.1",
+  "sha256": "e55bf123f0d8b8836579275e68683a6fd36bf14c96b59c84445faba2475e7f97",
+  "taille": 48007837,
   "nouveautes": [
-    "Nouvelle allure dans toute l'app : écritures soignées, plus de calme, un seul bouton doré par écran",
-    "Accueil : tes apps rangées dans le nichoir, le lever et le coucher du soleil sous l'heure",
-    "Écran verrouillé et premier lancement refaits ; « Ta semaine, racontée » dans Ma semaine",
-    "Défis : une seule page de consigne, et ils tiennent aussi en paysage"
+    "Le soleil : l'hiver aussi, l'heure de début et de fin des UVB (faibles)",
+    "Mise à jour : si Android ne répond pas, un bouton « Installer avec Android » prend le relais",
+    "Écran verrouillé : les notifications de Présence ne montrent plus leur contenu, et un réglage aide à cacher celui des autres apps"
   ]
 }
