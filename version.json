@@ -1,10 +1,10 @@
 {
-  "versionCode": 80301,
-  "versionName": "8.3.1",
-  "sha256": "a009592ded5cac0ea434c39de79dea3008c14fa58e81f753b25af4202d42b42e",
-  "taille": 43187995,
+  "versionCode": 80400,
+  "versionName": "8.4.0",
+  "sha256": "25f0320b05d2d1f2a28db9f9258fa029565b7d27dcb614938004b1c7a247313a",
+  "taille": 47278251,
   "nouveautes": [
-    "Défis : chaque épreuve montre d'abord sa consigne, le chrono ne part qu'à « C'est parti »",
-    "YouTube : le défi du zapping arrive tout de suite, même en plein écran"
+    "Tes paysages, nets en plein écran, jusque sur l'écran verrouillé",
+    "Premier lancement : tes paysages remplacent les illustrations"
   ]
 }
