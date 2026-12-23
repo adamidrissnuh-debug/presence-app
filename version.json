@@ -1,11 +1,12 @@
 {
-  "versionCode": 80502,
-  "versionName": "8.5.2",
-  "sha256": "2fed99b9dca1a744dbb8094f5347594a39e1a6cf4aaa70470a409d6cce6c2b2f",
-  "taille": 48010629,
+  "versionCode": 80600,
+  "versionName": "8.6.0",
+  "sha256": "a485a2bb24f7150135716d378013d5af95e3f4d4c06fdf9c7b4abaa653cb6258",
+  "taille": 48126433,
   "nouveautes": [
-    "Temps loin du téléphone : il compte dès que l'écran est verrouillé, la nuit comprise ; dès que tu déverrouilles, c'est du temps d'écran",
-    "Le même chiffre partout : accueil, Ma journée, Ma semaine, cercle, widget",
-    "Changement d'heure, premier jour et coup d'œil à l'écran verrouillé : calculs corrigés"
+    "Le carnet du soir : après 21 h, une page pour écrire ta journée, à l'écran et non plus dans les notifications",
+    "« Tu vas faire quoi ? » et « Tu as fait quoi ? » : tout tient sur un écran, sans défiler",
+    "Widgets : les longues citations se coupent proprement, et un seul bouton doré",
+    "Finitions partout : focus refait, plus aucun texte coupé, marges et « Retour » alignés"
   ]
 }
