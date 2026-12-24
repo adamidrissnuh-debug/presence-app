@@ -1,9 +1,11 @@
 {
-  "versionCode": 80601,
-  "versionName": "8.6.1",
-  "sha256": "817a2d8bcb3f12119aff30f1d48969b4c8915744c3dce82ddb777c83dae16414",
-  "taille": 48127621,
+  "versionCode": 80700,
+  "versionName": "8.7.0",
+  "sha256": "943e5d01ca85bc772119990ce34cd90b31433c9153c88ba67c3a56ab1a619fa7",
+  "taille": 48188089,
   "nouveautes": [
-    "Instagram en pause : le filtre des réels ne passe plus par-dessus l'écran « garde le doigt posé », tu peux débloquer"
+    "Mode Ultra : un téléphone simple, comme en 1980. Seules tes apps utiles restent, tout le reste est fermé",
+    "En mode Ultra, Présence se tait : l'écran verrouillé montre seulement ton temps loin du téléphone",
+    "Pour quitter le mode Ultra, garde le doigt posé 10 secondes"
   ]
 }
