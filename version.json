@@ -1,10 +1,11 @@
 {
-  "versionCode": 80800,
-  "versionName": "8.8.0",
-  "sha256": "18afd763afe32a976e53b34cc8fd9994e3cba63ed65618c21a4523ab8070926d",
-  "taille": 48173449,
+  "versionCode": 80900,
+  "versionName": "8.9.0",
+  "sha256": "d73b85555b943899abd038bd91dfa5ebbc498078514d5320152f1b6da50b2063",
+  "taille": 48214653,
   "nouveautes": [
-    "Réglages refaits : rangés par ce que tu veux faire, avec des mots simples, comme sur un iPhone",
-    "En haut des Réglages, « Tout va bien ? » te dit en un coup d'œil s'il y a quelque chose à réparer"
+    "Le grand chiffre devient ton temps sur le téléphone : plus il est bas, mieux c'est",
+    "Ton objectif : 1 h par jour au départ. Touche-le sur Ma journée pour le changer",
+    "Réglages plus simples : « L'essentiel » en haut, et le reste rangé sous « Plus d'options »"
   ]
 }
