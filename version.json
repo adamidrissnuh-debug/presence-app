@@ -1,11 +1,10 @@
 {
-  "versionCode": 80700,
-  "versionName": "8.7.0",
-  "sha256": "943e5d01ca85bc772119990ce34cd90b31433c9153c88ba67c3a56ab1a619fa7",
-  "taille": 48188089,
+  "versionCode": 80800,
+  "versionName": "8.8.0",
+  "sha256": "18afd763afe32a976e53b34cc8fd9994e3cba63ed65618c21a4523ab8070926d",
+  "taille": 48173449,
   "nouveautes": [
-    "Mode Ultra : un téléphone simple, comme en 1980. Seules tes apps utiles restent, tout le reste est fermé",
-    "En mode Ultra, Présence se tait : l'écran verrouillé montre seulement ton temps loin du téléphone",
-    "Pour quitter le mode Ultra, garde le doigt posé 10 secondes"
+    "Réglages refaits : rangés par ce que tu veux faire, avec des mots simples, comme sur un iPhone",
+    "En haut des Réglages, « Tout va bien ? » te dit en un coup d'œil s'il y a quelque chose à réparer"
   ]
 }
