@@ -1,9 +1,9 @@
 {
-  "versionCode": 80901,
-  "versionName": "8.9.1",
-  "sha256": "0bbefbff5a1bdea8ef26068cf2de2bf16fdeadbc1af6e86deafc83ca23dd77e3",
-  "taille": 48216329,
+  "versionCode": 80902,
+  "versionName": "8.9.2",
+  "sha256": "290e7ae33e4a829bfa5c3135f5039ac3032335f3aaa9ae72c714a0169220650a",
+  "taille": 48214709,
   "nouveautes": [
-    "Mode Ultra : les apps sont rangées par ordre alphabétique"
+    "Écran verrouillé : ton temps sur le téléphone se voit toujours, le jour, le soir, la nuit, et en mode Ultra"
   ]
 }
