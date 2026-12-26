@@ -1,9 +1,12 @@
 {
-  "versionCode": 80902,
-  "versionName": "8.9.2",
-  "sha256": "290e7ae33e4a829bfa5c3135f5039ac3032335f3aaa9ae72c714a0169220650a",
-  "taille": 48214709,
+  "versionCode": 81000,
+  "versionName": "8.10.0",
+  "sha256": "f944020ca54ce602306e22d86c550c496d29f3e24e45340e0beb3d5f587707b1",
+  "taille": 48254077,
   "nouveautes": [
-    "Écran verrouillé : ton temps sur le téléphone se voit toujours, le jour, le soir, la nuit, et en mode Ultra"
+    "Écran verrouillé : le temps qu'il te reste, tes « non » et ton record de pause",
+    "Après ton objectif, la pause dure 20 s et tes apps passent en noir et blanc",
+    "Ma semaine : le temps rendu à ta vie, en moments concrets",
+    "Mes proches : le temps rendu par toute la famille, ensemble, sans classement"
   ]
 }
