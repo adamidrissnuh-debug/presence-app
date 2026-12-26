@@ -1,9 +1,12 @@
 {
-  "versionCode": 81001,
-  "versionName": "8.10.1",
-  "sha256": "269ab65d816c7a2abb962061a25fd525d0e74660312c581424541e2f60fa3bc3",
-  "taille": 48259469,
+  "versionCode": 81100,
+  "versionName": "8.11.0",
+  "sha256": "dfd5d6f00b23ac8a19f69d3b78fdd403507ea75050de40904ff508b17a556470",
+  "taille": 48303338,
   "nouveautes": [
-    "Les rituels qu'on tient du doigt (la vague, l'eau, le potager…) démarrent tout de suite et avancent sans saccades"
+    "Une nouvelle allure : le lin le jour, la veilleuse la nuit",
+    "Tout est mieux rangé : Me protéger réunit toute la protection, les réglages sont plus courts",
+    "Ma journée, le Carnet et tes objectifs : l'essentiel en premier, en moins de mots",
+    "Un seul écran de dhikr, et un pacte en famille, sans classement"
   ]
 }
