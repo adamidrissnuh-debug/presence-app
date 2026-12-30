@@ -1,10 +1,9 @@
 {
-  "versionCode": 81200,
-  "versionName": "8.12.0",
-  "sha256": "66df6928a8eb8d4cef17ce03d82f86c79d252f11a71d41aed433661da80a49d2",
-  "taille": 48309550,
+  "versionCode": 81201,
+  "versionName": "8.12.1",
+  "sha256": "3a7edbdbb59a0a81e687e65341a4b62fbbc646edf71e7088621bcd0793086347",
+  "taille": 48310258,
   "nouveautes": [
-    "L'écran verrouillé devient un cadran : ta journée sur 24 h, le soleil, et le temps qui te reste",
-    "Un accueil plus léger : tes widgets sur un seul verre, une seule barre en bas"
+    "Sur l'accueil, les widgets de Présence n'ont plus ni cadre ni citation : ton fond d'écran reste visible"
   ]
 }
