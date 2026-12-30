@@ -1,9 +1,9 @@
 {
-  "versionCode": 81201,
-  "versionName": "8.12.1",
-  "sha256": "3a7edbdbb59a0a81e687e65341a4b62fbbc646edf71e7088621bcd0793086347",
-  "taille": 48310258,
+  "versionCode": 81202,
+  "versionName": "8.12.2",
+  "sha256": "cdf5fbb0935f11ee17116b1eaf64d339fea63a8cb7a152143af4a4076c650b34",
+  "taille": 48310294,
   "nouveautes": [
-    "Sur l'accueil, les widgets de Présence n'ont plus ni cadre ni citation : ton fond d'écran reste visible"
+    "Les widgets de Présence ne sont plus sur son accueil : le temps du jour est dans la ligne sous l'heure, le Focus dans la barre du bas"
   ]
 }
