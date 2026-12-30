@@ -1,12 +1,10 @@
 {
-  "versionCode": 81100,
-  "versionName": "8.11.0",
-  "sha256": "dfd5d6f00b23ac8a19f69d3b78fdd403507ea75050de40904ff508b17a556470",
-  "taille": 48303338,
+  "versionCode": 81200,
+  "versionName": "8.12.0",
+  "sha256": "66df6928a8eb8d4cef17ce03d82f86c79d252f11a71d41aed433661da80a49d2",
+  "taille": 48309550,
   "nouveautes": [
-    "Une nouvelle allure : le lin le jour, la veilleuse la nuit",
-    "Tout est mieux rangé : Me protéger réunit toute la protection, les réglages sont plus courts",
-    "Ma journée, le Carnet et tes objectifs : l'essentiel en premier, en moins de mots",
-    "Un seul écran de dhikr, et un pacte en famille, sans classement"
+    "L'écran verrouillé devient un cadran : ta journée sur 24 h, le soleil, et le temps qui te reste",
+    "Un accueil plus léger : tes widgets sur un seul verre, une seule barre en bas"
   ]
 }
