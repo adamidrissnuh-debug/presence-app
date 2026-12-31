@@ -1,12 +1,9 @@
 {
-  "versionCode": 81700,
-  "versionName": "8.17.0",
-  "sha256": "3123b722e490098dd3cefa50cc9f7f32d739119b67d762e1fcc828c5de0bc1a2",
-  "taille": 48516346,
+  "versionCode": 81701,
+  "versionName": "8.17.1",
+  "sha256": "fa99a08e7b1bd17c2321f02d49174c6bbbef91c56c5516a6a3d68822f61e31a4",
+  "taille": 48521354,
   "nouveautes": [
-    "Mes jours : le mois en cadrans, chaque cercle est une journée ; en bas, le temps rendu à ta vie ce mois-ci",
-    "Toucher un jour le raconte : son cadran, tes moments sur le téléphone et loin, les prières, les notes du jour",
-    "Prière : les cinq prières sur le cadran, la prochaine au centre ; dessous Dhikr, Coran (reprendre où tu t'es arrêté) et Invocations",
-    "Mes jours s'ouvre depuis Ma journée et depuis « Plus » sur l'accueil"
+    "La page d'un jour dit clairement quand : « 10 min sur le téléphone, entre 8:00 et 9:00 », « de 9:10 à 10:45 », « Fajr à 6:07 »"
   ]
 }
