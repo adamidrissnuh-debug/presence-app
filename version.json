@@ -1,12 +1,12 @@
 {
-  "versionCode": 81400,
-  "versionName": "8.14.0",
-  "sha256": "35c1a0b833ec961c9025bcd7b737c0a815da3b83a514d0ee852a92a2ed1acca3",
-  "taille": 48379702,
+  "versionCode": 81500,
+  "versionName": "8.15.0",
+  "sha256": "4cb34619bd71538e8e528f836047f27ce7249ff4a17baa794a60c56696400c96",
+  "taille": 48424306,
   "nouveautes": [
-    "Le cadran parle : « midi » en haut, « minuit » en bas, le lever et le coucher écrits, et une légende",
-    "Le cycle du corps, en option : ce que fait ton corps à chaque heure, et ce qui l'aide (Réglages › Écran verrouillé)",
-    "Un appui long sur l'heure de l'accueil : ta journée d'un coup d'œil",
-    "Le bas de l'accueil en trois ronds, l'objet de ton univers dans ses couleurs ; Ma journée plus fine"
+    "Avant d'entrer, un dhikr : au déverrouillage, avant d'ouvrir une app et en la quittant (si la prière est activée)",
+    "Plus de 20 invocations du Prophète ﷺ de tout moment, toujours courtes ; jamais celles du réveil ou du coucher ; « Passer » sans reproche",
+    "Chaque « C'est dit » ajoute une perle à ton bocal ; le vendredi soir, ton bocal de la semaine, puis l'étagère (page Dhikr)",
+    "Une seule fenêtre à la fois : avec une pause ou « Déjà de retour ? », le dhikr est dedans"
   ]
 }
