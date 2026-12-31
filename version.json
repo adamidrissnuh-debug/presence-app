@@ -1,9 +1,10 @@
 {
-  "versionCode": 81202,
-  "versionName": "8.12.2",
-  "sha256": "cdf5fbb0935f11ee17116b1eaf64d339fea63a8cb7a152143af4a4076c650b34",
-  "taille": 48310294,
+  "versionCode": 81300,
+  "versionName": "8.13.0",
+  "sha256": "e7989f8f432a31a4b56bca9bd601f6851a9e848f9ffd9fce6de30add445bd5e1",
+  "taille": 48339726,
   "nouveautes": [
-    "Les widgets de Présence ne sont plus sur son accueil : le temps du jour est dans la ligne sous l'heure, le Focus dans la barre du bas"
+    "Les urgences passent : « urgent », « appelle-moi »… même mal écrit, avec leur propre son et trois vibrations",
+    "Le résumé devient un courrier : les gens d'abord, regroupés par personne. Et un accueil plus fin"
   ]
 }
