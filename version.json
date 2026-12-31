@@ -1,9 +1,10 @@
 {
-  "versionCode": 81701,
-  "versionName": "8.17.1",
-  "sha256": "fa99a08e7b1bd17c2321f02d49174c6bbbef91c56c5516a6a3d68822f61e31a4",
-  "taille": 48521354,
+  "versionCode": 81800,
+  "versionName": "8.18.0",
+  "sha256": "44014812049d0281604b34a1f496e939ce3a6be4c53321cd71b761a1f3af5d02",
+  "taille": 48523406,
   "nouveautes": [
-    "La page d'un jour dit clairement quand : « 10 min sur le téléphone, entre 8:00 et 9:00 », « de 9:10 à 10:45 », « Fajr à 6:07 »"
+    "Mes proches : chaque proche a son petit cadran, sa journée et ses moments sur le téléphone heure par heure (jamais ses apps)",
+    "En bas de Mes proches : le temps rendu à vos vies cette semaine, ensemble, puis « Inviter un proche »"
   ]
 }
