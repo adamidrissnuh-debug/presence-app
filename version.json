@@ -1,10 +1,10 @@
 {
-  "versionCode": 82000,
-  "versionName": "8.20.0",
-  "sha256": "2b6adbbf1455a458dbbb55e25185b09743218287b78444ac47ae8908614fd93a",
-  "taille": 48578026,
+  "versionCode": 82100,
+  "versionName": "8.21.0",
+  "sha256": "4d8c86a971bad2bdb607d1bfc3d8491304ed0846126dc52e78d81cebf726e47a",
+  "taille": 48602794,
   "nouveautes": [
-    "Ma fermeté : une seule échelle, Douce, Équilibrée, Ferme ; un toucher sur l'arc suffit, et trois phrases disent ce que ça change",
-    "« Voir le détail » garde les réglages un par un (la pause, les urgences, les apps)"
+    "Un premier lancement plus court : le cadran vide, le temps par jour, les apps à mettre en pause, la prière, les accès, et ton premier jour",
+    "Les apps les plus utilisées de ta semaine viennent d'abord, avec leur temps par jour ; un petit anneau en haut montre où tu en es"
   ]
 }
