@@ -1,10 +1,9 @@
 {
-  "versionCode": 81302,
-  "versionName": "8.13.2",
-  "sha256": "46c7986c1f1889367d029f467f6158ecd1295df6853caa4ee7f66b3f8ee578da",
-  "taille": 48339126,
+  "versionCode": 81303,
+  "versionName": "8.13.3",
+  "sha256": "4598cb58d80b5c685282376474e530367ba5d3d02fdbe74f4e338f314e52f048",
+  "taille": 48338774,
   "nouveautes": [
-    "Ma journée plus fine : le chiffre du jour, sa phrase et la courbe plus petits, des titres plus sobres",
-    "L'objet de chaque univers revient au centre de la barre ; « Rechercher » s'en va (glisse vers le haut)"
+    "Le bas de l'accueil en trois ronds : Focus, l'objet de ton univers dans ses vraies couleurs, et ⋯"
   ]
 }
