@@ -1,9 +1,12 @@
 {
-  "versionCode": 81303,
-  "versionName": "8.13.3",
-  "sha256": "4598cb58d80b5c685282376474e530367ba5d3d02fdbe74f4e338f314e52f048",
-  "taille": 48338774,
+  "versionCode": 81400,
+  "versionName": "8.14.0",
+  "sha256": "35c1a0b833ec961c9025bcd7b737c0a815da3b83a514d0ee852a92a2ed1acca3",
+  "taille": 48379702,
   "nouveautes": [
-    "Le bas de l'accueil en trois ronds : Focus, l'objet de ton univers dans ses vraies couleurs, et ⋯"
+    "Le cadran parle : « midi » en haut, « minuit » en bas, le lever et le coucher écrits, et une légende",
+    "Le cycle du corps, en option : ce que fait ton corps à chaque heure, et ce qui l'aide (Réglages › Écran verrouillé)",
+    "Un appui long sur l'heure de l'accueil : ta journée d'un coup d'œil",
+    "Le bas de l'accueil en trois ronds, l'objet de ton univers dans ses couleurs ; Ma journée plus fine"
   ]
 }
