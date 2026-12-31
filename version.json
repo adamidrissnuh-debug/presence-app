@@ -1,10 +1,10 @@
 {
-  "versionCode": 81301,
-  "versionName": "8.13.1",
-  "sha256": "fe20d2258e7354c34bc18a64f1016c7d65fc193b5b586682d7376d9f548dae6e",
-  "taille": 48340098,
+  "versionCode": 81302,
+  "versionName": "8.13.2",
+  "sha256": "46c7986c1f1889367d029f467f6158ecd1295df6853caa4ee7f66b3f8ee578da",
+  "taille": 48339126,
   "nouveautes": [
-    "L'écran verrouillé dit ce qui t'attend : « Rien d'urgent. 7 messages t'attendent à 18:00. »",
-    "Accueil plus fin : heure et apps plus petites, une simple grille au centre de la barre, la barre plus loin des boutons d'Android"
+    "Ma journée plus fine : le chiffre du jour, sa phrase et la courbe plus petits, des titres plus sobres",
+    "L'objet de chaque univers revient au centre de la barre ; « Rechercher » s'en va (glisse vers le haut)"
   ]
 }
