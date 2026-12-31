@@ -1,10 +1,11 @@
 {
-  "versionCode": 82100,
-  "versionName": "8.21.0",
-  "sha256": "4d8c86a971bad2bdb607d1bfc3d8491304ed0846126dc52e78d81cebf726e47a",
-  "taille": 48602794,
+  "versionCode": 82200,
+  "versionName": "8.22.0",
+  "sha256": "db2c73a1e3dc485e22f7f96a9a52a0efb8e50464b3fe71eba935a8011adebd13",
+  "taille": 48633262,
   "nouveautes": [
-    "Un premier lancement plus court : le cadran vide, le temps par jour, les apps à mettre en pause, la prière, les accès, et ton premier jour",
-    "Les apps les plus utilisées de ta semaine viennent d'abord, avec leur temps par jour ; un petit anneau en haut montre où tu en es"
+    "En ouvrant une app, tu choisis 2, 5 ou 15 min ; un fil très fin en haut de l'écran se remplit jusqu'au temps choisi",
+    "Le temps dépassé, l'app se voile et se floute peu à peu (le flou demande Android 12 ou plus), avec ta raison si tu l'as écrite",
+    "En revenant à l'accueil, une seule chose à faire maintenant : ta liste « pour plus tard » ou ton livre en cours"
   ]
 }
