@@ -1,10 +1,10 @@
 {
-  "versionCode": 81800,
-  "versionName": "8.18.0",
-  "sha256": "44014812049d0281604b34a1f496e939ce3a6be4c53321cd71b761a1f3af5d02",
-  "taille": 48523406,
+  "versionCode": 81900,
+  "versionName": "8.19.0",
+  "sha256": "f1dc8935d1aa382860b6d564593c78dc886b047193d2cd1618ef4f7b00d9dc1c",
+  "taille": 48561162,
   "nouveautes": [
-    "Mes proches : chaque proche a son petit cadran, sa journée et ses moments sur le téléphone heure par heure (jamais ses apps)",
-    "En bas de Mes proches : le temps rendu à vos vies cette semaine, ensemble, puis « Inviter un proche »"
+    "Les réglages en phrases : « Je veux passer moins de 1 h par jour sur mon téléphone… » ; chaque mot souligné se change d'un toucher",
+    "Cinq groupes : Mon téléphone, Mes nuits, Mes notifications, Ma vie, Mon écran ; les pages détaillées restent dessous, « Pour les experts »"
   ]
 }
