@@ -1,12 +1,12 @@
 {
-  "versionCode": 81500,
-  "versionName": "8.15.0",
-  "sha256": "4cb34619bd71538e8e528f836047f27ce7249ff4a17baa794a60c56696400c96",
-  "taille": 48424306,
+  "versionCode": 81600,
+  "versionName": "8.16.0",
+  "sha256": "b92f5066f4dfb8b3651d33d5ac0dea28c4572142df273db3cf1e9c321980562e",
+  "taille": 48469854,
   "nouveautes": [
-    "Avant d'entrer, un dhikr : au déverrouillage, avant d'ouvrir une app et en la quittant (si la prière est activée)",
-    "Plus de 20 invocations du Prophète ﷺ de tout moment, toujours courtes ; jamais celles du réveil ou du coucher ; « Passer » sans reproche",
-    "Chaque « C'est dit » ajoute une perle à ton bocal ; le vendredi soir, ton bocal de la semaine, puis l'étagère (page Dhikr)",
-    "Une seule fenêtre à la fois : avec une pause ou « Déjà de retour ? », le dhikr est dedans"
+    "« Pour plus tard » : une question te passe par la tête ? Note-la en deux secondes (tuile des réglages rapides, même verrouillé), regarde tout le soir",
+    "Le soir, l'accueil dit « 3 choses pour plus tard » ; la liste est aussi dans « Plus »",
+    "Le dimanche à 19 h, ta lettre de la semaine : ton temps, ton plus beau jour, ton bocal et tes notes, sur une seule page",
+    "Les touches de Présence : « C'est dit » fait le bruit d'une perle qui tombe, une pause s'ouvre sur un léger souffle (jamais en silencieux)"
   ]
 }
