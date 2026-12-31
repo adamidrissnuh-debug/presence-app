@@ -1,10 +1,10 @@
 {
-  "versionCode": 81300,
-  "versionName": "8.13.0",
-  "sha256": "e7989f8f432a31a4b56bca9bd601f6851a9e848f9ffd9fce6de30add445bd5e1",
-  "taille": 48339726,
+  "versionCode": 81301,
+  "versionName": "8.13.1",
+  "sha256": "fe20d2258e7354c34bc18a64f1016c7d65fc193b5b586682d7376d9f548dae6e",
+  "taille": 48340098,
   "nouveautes": [
-    "Les urgences passent : « urgent », « appelle-moi »… même mal écrit, avec leur propre son et trois vibrations",
-    "Le résumé devient un courrier : les gens d'abord, regroupés par personne. Et un accueil plus fin"
+    "L'écran verrouillé dit ce qui t'attend : « Rien d'urgent. 7 messages t'attendent à 18:00. »",
+    "Accueil plus fin : heure et apps plus petites, une simple grille au centre de la barre, la barre plus loin des boutons d'Android"
   ]
 }
