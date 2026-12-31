@@ -1,10 +1,10 @@
 {
-  "versionCode": 81900,
-  "versionName": "8.19.0",
-  "sha256": "f1dc8935d1aa382860b6d564593c78dc886b047193d2cd1618ef4f7b00d9dc1c",
-  "taille": 48561162,
+  "versionCode": 82000,
+  "versionName": "8.20.0",
+  "sha256": "2b6adbbf1455a458dbbb55e25185b09743218287b78444ac47ae8908614fd93a",
+  "taille": 48578026,
   "nouveautes": [
-    "Les réglages en phrases : « Je veux passer moins de 1 h par jour sur mon téléphone… » ; chaque mot souligné se change d'un toucher",
-    "Cinq groupes : Mon téléphone, Mes nuits, Mes notifications, Ma vie, Mon écran ; les pages détaillées restent dessous, « Pour les experts »"
+    "Ma fermeté : une seule échelle, Douce, Équilibrée, Ferme ; un toucher sur l'arc suffit, et trois phrases disent ce que ça change",
+    "« Voir le détail » garde les réglages un par un (la pause, les urgences, les apps)"
   ]
 }
