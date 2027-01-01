@@ -1,9 +1,9 @@
 {
-  "versionCode": 83200,
-  "versionName": "8.32.0",
-  "sha256": "b01a834434dde439b0985dafba777cc74a5a0cec3dde9d658929874b7b3133cb",
-  "taille": 48702798,
+  "versionCode": 83300,
+  "versionName": "8.33.0",
+  "sha256": "4720e7c4c930f272f844ebbc4c1bda5d84ab156fb985e85345dece6b52a7dd95",
+  "taille": 48711982,
   "nouveautes": [
-    "La pause raccourcit au fil de la journée : complète les deux premières fois, sans citation la 3ᵉ et la 4ᵉ, presque rien à partir de la 5ᵉ (le titre, le petit cadran, « Rester libre »). Ton plan, le mot d'un proche et le dhikr restent toujours"
+    "Le téléphone dort : pendant ta nuit (Mes nuits), l'accueil devient presque noir. Un anneau qui ne montre que la nuit et la lune, l'heure, « Ton téléphone dort jusqu'à 7:00 », le dhikr du coucher si la prière est allumée, et tout en bas, discret, « Besoin du téléphone ? »"
   ]
 }
