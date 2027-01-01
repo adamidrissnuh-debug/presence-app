@@ -1,9 +1,9 @@
 {
-  "versionCode": 83300,
-  "versionName": "8.33.0",
-  "sha256": "4720e7c4c930f272f844ebbc4c1bda5d84ab156fb985e85345dece6b52a7dd95",
-  "taille": 48711982,
+  "versionCode": 83400,
+  "versionName": "8.34.0",
+  "sha256": "3a81e20ebf0c259d0280841340f053771a02822f7a3cc5d70777d7f35dcb3f6f",
+  "taille": 48769378,
   "nouveautes": [
-    "Le téléphone dort : pendant ta nuit (Mes nuits), l'accueil devient presque noir. Un anneau qui ne montre que la nuit et la lune, l'heure, « Ton téléphone dort jusqu'à 7:00 », le dhikr du coucher si la prière est allumée, et tout en bas, discret, « Besoin du téléphone ? »"
+    "Un nouveau widget, « Présence · Cadran du jour », pour ceux qui gardent un autre écran d'accueil : le même cadran que l'écran verrouillé (le soleil, tes moments sur le téléphone, les prières) avec le temps qui reste au centre. Le toucher ouvre Mes jours"
   ]
 }
