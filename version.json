@@ -1,11 +1,9 @@
 {
-  "versionCode": 82200,
-  "versionName": "8.22.0",
-  "sha256": "db2c73a1e3dc485e22f7f96a9a52a0efb8e50464b3fe71eba935a8011adebd13",
-  "taille": 48633262,
+  "versionCode": 82300,
+  "versionName": "8.23.0",
+  "sha256": "24adcf501a04da212080877b8bb8ac3a65efac3e360115c7f4f43d383641b524",
+  "taille": 48634702,
   "nouveautes": [
-    "En ouvrant une app, tu choisis 2, 5 ou 15 min ; un fil très fin en haut de l'écran se remplit jusqu'au temps choisi",
-    "Le temps dépassé, l'app se voile et se floute peu à peu (le flou demande Android 12 ou plus), avec ta raison si tu l'as écrite",
-    "En revenant à l'accueil, une seule chose à faire maintenant : ta liste « pour plus tard » ou ton livre en cours"
+    "Dans la pause, « Une question ? Garde-la pour ce soir » : l'app reste fermée, la question se note, et tu la retrouves le soir"
   ]
 }
