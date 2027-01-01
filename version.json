@@ -1,9 +1,10 @@
 {
-  "versionCode": 82700,
-  "versionName": "8.27.0",
-  "sha256": "2adbde813f5bd5280d18c6da5106365a2a5416f152db302a1a72a3a896eb47fd",
-  "taille": 48673066,
+  "versionCode": 82701,
+  "versionName": "8.27.1",
+  "sha256": "6d5a27586aaf53395058049f473bea10e3d0c01f8ad2cf29a366dbb7450b7436",
+  "taille": 48676362,
   "nouveautes": [
-    "Les coups d'œil sans raison : un déverrouillage de moins d'une minute où rien (ou une seule app) n'est ouvert. Le soir, la page « Qu'as-tu fait de ta journée ? » dit combien, sans score ni jugement"
+    "L'écran verrouillé ne dit plus « Rien d'urgent. 6 messages t'attendent à 9:00 » : le chiffre comptait aussi des notifications déjà lues ou qui n'étaient pas des messages",
+    "Phonétique des dhikrs, des invocations et du Coran : le 3ayn (ع) s'écrit « 3 », pour ne plus le confondre avec la hamza (') : « ba3da », « 3alayhi »"
   ]
 }
