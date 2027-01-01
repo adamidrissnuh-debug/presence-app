@@ -1,9 +1,9 @@
 {
-  "versionCode": 83000,
-  "versionName": "8.30.0",
-  "sha256": "7d50a834604d306d960adc6b4841fd8930cd0a34da78b1c1bc7c132ca52427ec",
-  "taille": 48695062,
+  "versionCode": 83100,
+  "versionName": "8.31.0",
+  "sha256": "e4870897d47344cc442b4cb13838b2e2495696aec1874997e323f38ace9aab1d",
+  "taille": 48700794,
   "nouveautes": [
-    "L'étoile des favoris : l'écran Notifications dit combien de contacts ont l'étoile (leurs messages passent toujours, même en mode calme) et ouvre Contacts d'un toucher. S'il n'y en a aucun, allumer le mode calme le rappelle"
+    "La pause amie : en haut de la pause, un petit cadran de 24 h montre quand tu as ouvert cette app aujourd'hui, au-dessus de « 3ᵉ fois aujourd'hui ». Pas de chiffre de plus, pas de rouge : juste tes moments, et le point de maintenant"
   ]
 }
