@@ -1,9 +1,9 @@
 {
-  "versionCode": 83500,
-  "versionName": "8.35.0",
-  "sha256": "ab46e6163bb6f1ae7fc56cad3552c794197abd65aa6f3625a62aefdf5711bd1e",
-  "taille": 48820406,
+  "versionCode": 83501,
+  "versionName": "8.35.1",
+  "sha256": "6e6d50300738879ccee43fc1d32d0107de36e34a8d867e81d6751af9ef87ba0c",
+  "taille": 48821278,
   "nouveautes": [
-    "Deux nouveaux widgets : « Présence · Loin du téléphone » (ta plus longue pause aujourd'hui, et la barre vers ton record) et « Présence · Ma semaine » (tes sept derniers jours en petits cadrans, aujourd'hui entouré). Le toucher ouvre Mes jours"
+    "Ne plus protéger une app coupe aussi ses vidéos courtes (Reels, stories, Shorts) ; la protéger à nouveau les rallume"
   ]
 }
