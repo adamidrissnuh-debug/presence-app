@@ -1,10 +1,9 @@
 {
-  "versionCode": 82701,
-  "versionName": "8.27.1",
-  "sha256": "6d5a27586aaf53395058049f473bea10e3d0c01f8ad2cf29a366dbb7450b7436",
-  "taille": 48676362,
+  "versionCode": 82800,
+  "versionName": "8.28.0",
+  "sha256": "8f3137da3472bbee8402d87428eabf84f0c46cf5f7a7959484b1dadc4d338d7c",
+  "taille": 48679886,
   "nouveautes": [
-    "L'écran verrouillé ne dit plus « Rien d'urgent. 6 messages t'attendent à 9:00 » : le chiffre comptait aussi des notifications déjà lues ou qui n'étaient pas des messages",
-    "Phonétique des dhikrs, des invocations et du Coran : le 3ayn (ع) s'écrit « 3 », pour ne plus le confondre avec la hamza (') : « ba3da », « 3alayhi »"
+    "Une place pour le téléphone : branché et verrouillé, il est « à sa place ». L'écran verrouillé dit « À sa place depuis 19:10 », et le soir, la page de ta journée dit combien de temps"
   ]
 }
