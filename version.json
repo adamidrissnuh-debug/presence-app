@@ -1,9 +1,9 @@
 {
-  "versionCode": 82300,
-  "versionName": "8.23.0",
-  "sha256": "24adcf501a04da212080877b8bb8ac3a65efac3e360115c7f4f43d383641b524",
-  "taille": 48634702,
+  "versionCode": 82400,
+  "versionName": "8.24.0",
+  "sha256": "371d25b6dc8e29579373424161958854dfe9e7953545f47a4b767bc85c78dca3",
+  "taille": 48642358,
   "nouveautes": [
-    "Dans la pause, « Une question ? Garde-la pour ce soir » : l'app reste fermée, la question se note, et tu la retrouves le soir"
+    "La page d'un jour dit aussi ce que tu as répondu à la pause : « Instagram, par ennui », « c'était un besoin », « laissée fermée »"
   ]
 }
