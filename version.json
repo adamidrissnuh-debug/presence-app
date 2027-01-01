@@ -1,9 +1,9 @@
 {
-  "versionCode": 83501,
-  "versionName": "8.35.1",
-  "sha256": "6e6d50300738879ccee43fc1d32d0107de36e34a8d867e81d6751af9ef87ba0c",
-  "taille": 48821278,
+  "versionCode": 83600,
+  "versionName": "8.36.0",
+  "sha256": "3324d7f866d2a3f48fa8e56382c7fc93e31c64d4aae3d3a8d2a021024c9ca1d4",
+  "taille": 48842186,
   "nouveautes": [
-    "Ne plus protéger une app coupe aussi ses vidéos courtes (Reels, stories, Shorts) ; la protéger à nouveau les rallume"
+    "Les Réglages en six pièces : Mon temps, Mes apps, Mes moments, Mes notifications, Ma prière, Mon écran. Chaque pièce se résume en une phrase, et chaque chose n'a plus qu'une place. Ce qui est technique vit dans « L'atelier », tout en bas"
   ]
 }
