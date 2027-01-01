@@ -1,9 +1,9 @@
 {
-  "versionCode": 82900,
-  "versionName": "8.29.0",
-  "sha256": "40da9d861f155715b00022afbd577ae2ad54c0d7ae3563e3475844efac849930",
-  "taille": 48688194,
+  "versionCode": 83000,
+  "versionName": "8.30.0",
+  "sha256": "7d50a834604d306d960adc6b4841fd8930cd0a34da78b1c1bc7c132ca52427ec",
+  "taille": 48695062,
   "nouveautes": [
-    "Le silence dans les oreilles : après 30 min de son au casque, de temps en temps (au plus tous les 3 jours), une notification discrète propose « Et si tu marchais sans rien dans les oreilles ? ». Rien n'est compté. Réglable dans les réglages en phrases"
+    "L'étoile des favoris : l'écran Notifications dit combien de contacts ont l'étoile (leurs messages passent toujours, même en mode calme) et ouvre Contacts d'un toucher. S'il n'y en a aucun, allumer le mode calme le rappelle"
   ]
 }
