@@ -1,9 +1,9 @@
 {
-  "versionCode": 83400,
-  "versionName": "8.34.0",
-  "sha256": "3a81e20ebf0c259d0280841340f053771a02822f7a3cc5d70777d7f35dcb3f6f",
-  "taille": 48769378,
+  "versionCode": 83500,
+  "versionName": "8.35.0",
+  "sha256": "ab46e6163bb6f1ae7fc56cad3552c794197abd65aa6f3625a62aefdf5711bd1e",
+  "taille": 48820406,
   "nouveautes": [
-    "Un nouveau widget, « Présence · Cadran du jour », pour ceux qui gardent un autre écran d'accueil : le même cadran que l'écran verrouillé (le soleil, tes moments sur le téléphone, les prières) avec le temps qui reste au centre. Le toucher ouvre Mes jours"
+    "Deux nouveaux widgets : « Présence · Loin du téléphone » (ta plus longue pause aujourd'hui, et la barre vers ton record) et « Présence · Ma semaine » (tes sept derniers jours en petits cadrans, aujourd'hui entouré). Le toucher ouvre Mes jours"
   ]
 }
