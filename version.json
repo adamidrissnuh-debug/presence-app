@@ -1,9 +1,9 @@
 {
-  "versionCode": 83100,
-  "versionName": "8.31.0",
-  "sha256": "e4870897d47344cc442b4cb13838b2e2495696aec1874997e323f38ace9aab1d",
-  "taille": 48700794,
+  "versionCode": 83200,
+  "versionName": "8.32.0",
+  "sha256": "b01a834434dde439b0985dafba777cc74a5a0cec3dde9d658929874b7b3133cb",
+  "taille": 48702798,
   "nouveautes": [
-    "La pause amie : en haut de la pause, un petit cadran de 24 h montre quand tu as ouvert cette app aujourd'hui, au-dessus de « 3ᵉ fois aujourd'hui ». Pas de chiffre de plus, pas de rouge : juste tes moments, et le point de maintenant"
+    "La pause raccourcit au fil de la journée : complète les deux premières fois, sans citation la 3ᵉ et la 4ᵉ, presque rien à partir de la 5ᵉ (le titre, le petit cadran, « Rester libre »). Ton plan, le mot d'un proche et le dhikr restent toujours"
   ]
 }
