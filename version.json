@@ -1,11 +1,9 @@
 {
-  "versionCode": 82500,
-  "versionName": "8.25.0",
-  "sha256": "0dcd4bf27ca59c7f78342256a4979472aafe0cb3445d57ea5e4a8e91cf2e7304",
-  "taille": 48666158,
+  "versionCode": 82600,
+  "versionName": "8.26.0",
+  "sha256": "580fd43f42fa949ef983c0916ae6d26fd1d135182d08bf65d41bdc296647e9ae",
+  "taille": 48671854,
   "nouveautes": [
-    "Ma fermeté : chaque cran se dit avec une phrase sur toi, et tes 7 derniers jours peuvent proposer un cran de plus ou de moins",
-    "En Ferme, la pause demande « Pour quoi faire ? » : répondre à quelqu'un, chercher une info, le travail ; l'app s'ouvre juste pour ça",
-    "Les heures fragiles : plus ferme seulement aux heures où tu craques, d'après tes pauses"
+    "Le soir aussi, une fois par semaine : la page « Qu'as-tu fait de ta journée ? » peut proposer un cran de plus ou de moins, avec un lien vers Ma fermeté"
   ]
 }
