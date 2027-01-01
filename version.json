@@ -1,9 +1,9 @@
 {
-  "versionCode": 82600,
-  "versionName": "8.26.0",
-  "sha256": "580fd43f42fa949ef983c0916ae6d26fd1d135182d08bf65d41bdc296647e9ae",
-  "taille": 48671854,
+  "versionCode": 82700,
+  "versionName": "8.27.0",
+  "sha256": "2adbde813f5bd5280d18c6da5106365a2a5416f152db302a1a72a3a896eb47fd",
+  "taille": 48673066,
   "nouveautes": [
-    "Le soir aussi, une fois par semaine : la page « Qu'as-tu fait de ta journée ? » peut proposer un cran de plus ou de moins, avec un lien vers Ma fermeté"
+    "Les coups d'œil sans raison : un déverrouillage de moins d'une minute où rien (ou une seule app) n'est ouvert. Le soir, la page « Qu'as-tu fait de ta journée ? » dit combien, sans score ni jugement"
   ]
 }
