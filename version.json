@@ -1,9 +1,9 @@
 {
-  "versionCode": 82800,
-  "versionName": "8.28.0",
-  "sha256": "8f3137da3472bbee8402d87428eabf84f0c46cf5f7a7959484b1dadc4d338d7c",
-  "taille": 48679886,
+  "versionCode": 82900,
+  "versionName": "8.29.0",
+  "sha256": "40da9d861f155715b00022afbd577ae2ad54c0d7ae3563e3475844efac849930",
+  "taille": 48688194,
   "nouveautes": [
-    "Une place pour le téléphone : branché et verrouillé, il est « à sa place ». L'écran verrouillé dit « À sa place depuis 19:10 », et le soir, la page de ta journée dit combien de temps"
+    "Le silence dans les oreilles : après 30 min de son au casque, de temps en temps (au plus tous les 3 jours), une notification discrète propose « Et si tu marchais sans rien dans les oreilles ? ». Rien n'est compté. Réglable dans les réglages en phrases"
   ]
 }
