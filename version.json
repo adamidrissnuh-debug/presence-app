@@ -1,9 +1,9 @@
 {
-  "versionCode": 84100,
-  "versionName": "8.41.0",
-  "sha256": "c5657662877596b12829e233c7d38af206e5aabeb8ab865d4d54dfce13a33fe0",
-  "taille": 48762958,
+  "versionCode": 84200,
+  "versionName": "8.42.0",
+  "sha256": "5a082768d8645a8bc65da2d3fa988dfa96f703accd3ca4c23a01f84572791ba8",
+  "taille": 48769166,
   "nouveautes": [
-    "La fiche de chaque app rassemble tout : sa pause, ses heures, le téléphone essentiel, et maintenant ses vidéos courtes (Reels, Shorts, stories…)"
+    "Les heures de prière allégées : les six horaires et la qibla, puis les rappels en deux phrases. Le calcul et les ajustements de ta mosquée sont repliés"
   ]
 }
