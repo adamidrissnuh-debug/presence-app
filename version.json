@@ -1,9 +1,9 @@
 {
-  "versionCode": 84401,
-  "versionName": "8.44.1",
-  "sha256": "e1369e3aec4eca461a51223f80b17c602206c0a7383778e069329b38edecfbf7",
-  "taille": 48769690,
+  "versionCode": 84500,
+  "versionName": "8.45.0",
+  "sha256": "748f7d42976861e8e36ada34cdad72621e8a29b1f7ae062b06b74a8b8ae9e4cb",
+  "taille": 48773786,
   "nouveautes": [
-    "Les réglages retirés dans la 8.44.0 reviennent : « Téléphone face contre la table », « 30 secondes pour toi », les couleurs d'Android et l'objectif sur l'écran verrouillé"
+    "Le Carnet allégé : tes notes d'abord. La lettre, les livres, la science et les souvenirs tiennent en une ligne de mots, les vidéos à noter en une ligne qu'on déplie, et « Partager » est dans chaque note"
   ]
 }
