@@ -1,9 +1,9 @@
 {
-  "versionCode": 84200,
-  "versionName": "8.42.0",
-  "sha256": "5a082768d8645a8bc65da2d3fa988dfa96f703accd3ca4c23a01f84572791ba8",
-  "taille": 48769166,
+  "versionCode": 84300,
+  "versionName": "8.43.0",
+  "sha256": "4417aba27685a1677bc83d3492cc1fac390cbde6dc3729260526818982c4c32e",
+  "taille": 48771402,
   "nouveautes": [
-    "Les heures de prière allégées : les six horaires et la qibla, puis les rappels en deux phrases. Le calcul et les ajustements de ta mosquée sont repliés"
+    "Réglages : chaque chose à une seule place. Les vidéos courtes sont dans la fiche de chaque app, la langue, le texte et les sons dans les phrases en haut de Mon écran, le Coran et les livres dans leurs onglets. La recherche trouve toujours tout"
   ]
 }
