@@ -1,9 +1,9 @@
 {
-  "versionCode": 83800,
-  "versionName": "8.38.0",
-  "sha256": "9bd099fd52377cba4bd83e795f2afc1bd40b326872a07eb9ac65a830d93b5bbc",
-  "taille": 48829890,
+  "versionCode": 83900,
+  "versionName": "8.39.0",
+  "sha256": "0fedafd7a006dfed438cb9af22da02ccd13c8747ed31e100c55298d0233b049d",
+  "taille": 48766246,
   "nouveautes": [
-    "Me protéger allégé : ta fermeté en tête, puis quatre cartes, les mêmes que dans les Réglages (Mes apps, Mon temps, Mes moments, Mes notifications), chacune résumée en une phrase. Le mode Ultra vit dans Mes moments"
+    "Le noir et blanc est retiré : il demandait des étapes techniques. Si tu l'avais, tes couleurs reviennent d'elles-mêmes"
   ]
 }
