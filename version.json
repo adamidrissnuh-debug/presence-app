@@ -1,9 +1,9 @@
 {
-  "versionCode": 83700,
-  "versionName": "8.37.0",
-  "sha256": "77d540175d71c5306f05e4638f9a0c44311a2f2eb471638dbcf94fc810eeb1f9",
-  "taille": 48835266,
+  "versionCode": 83800,
+  "versionName": "8.38.0",
+  "sha256": "9bd099fd52377cba4bd83e795f2afc1bd40b326872a07eb9ac65a830d93b5bbc",
+  "taille": 48829890,
   "nouveautes": [
-    "Ma journée allégée : ton intention sous le bonjour, ta journée en un chiffre et une phrase, une seule carte à la fois, et un seul lien, Mes jours (Ma semaine et Tous les chiffres sont en bas de Mes jours). Le reste se trouve par « Que veux-tu faire ? »"
+    "Me protéger allégé : ta fermeté en tête, puis quatre cartes, les mêmes que dans les Réglages (Mes apps, Mon temps, Mes moments, Mes notifications), chacune résumée en une phrase. Le mode Ultra vit dans Mes moments"
   ]
 }
