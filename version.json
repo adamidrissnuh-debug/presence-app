@@ -1,9 +1,9 @@
 {
-  "versionCode": 83901,
-  "versionName": "8.39.1",
-  "sha256": "a321490a1af711c6d9b5ec546e40e6f250cc4e0defee76ebbcaddb8a6ffc2a80",
-  "taille": 48748410,
+  "versionCode": 84000,
+  "versionName": "8.40.0",
+  "sha256": "0039007cf25773e6d7b853d20e85620cb0f72b2f3c9d40ecc55eef09b8bce833",
+  "taille": 48761498,
   "nouveautes": [
-    "Le voile rouge du soir ne touche plus à l'éclairage de nuit d'Android : s'il l'avait allumé, il le rend tel quel"
+    "Mes proches allégé : tes proches, une phrase pour la semaine, puis deux portes, Un mot et Ensemble. Encourager se trouve en touchant un proche"
   ]
 }
