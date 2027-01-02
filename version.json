@@ -1,9 +1,9 @@
 {
-  "versionCode": 84400,
-  "versionName": "8.44.0",
-  "sha256": "127b9ad33b25980366793d286c3ebcdf97121abc0af62f99fadf437533d76c3e",
-  "taille": 48751214,
+  "versionCode": 84300,
+  "versionName": "8.43.0",
+  "sha256": "4417aba27685a1677bc83d3492cc1fac390cbde6dc3729260526818982c4c32e",
+  "taille": 48771402,
   "nouveautes": [
-    "Moins de réglages, à ta demande : « Téléphone face contre la table », « 30 secondes pour toi », les couleurs d'Android et l'objectif sur l'écran verrouillé sont retirés"
+    "Réglages : chaque chose à une seule place. Les vidéos courtes sont dans la fiche de chaque app, la langue, le texte et les sons dans les phrases en haut de Mon écran, le Coran et les livres dans leurs onglets. La recherche trouve toujours tout"
   ]
 }
