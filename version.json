@@ -1,9 +1,9 @@
 {
-  "versionCode": 84500,
-  "versionName": "8.45.0",
-  "sha256": "748f7d42976861e8e36ada34cdad72621e8a29b1f7ae062b06b74a8b8ae9e4cb",
-  "taille": 48773786,
+  "versionCode": 84600,
+  "versionName": "8.46.0",
+  "sha256": "936152acf5214529a64d2353f1ef3532cf6c560d4dcc138eccf7ce7542b17632",
+  "taille": 48758086,
   "nouveautes": [
-    "Le Carnet allégé : tes notes d'abord. La lettre, les livres, la science et les souvenirs tiennent en une ligne de mots, les vidéos à noter en une ligne qu'on déplie, et « Partager » est dans chaque note"
+    "Moins de réglages, à ta demande : les couleurs d'Android (palette et volet Samsung) et l'objectif sur l'écran verrouillé sont retirés"
   ]
 }
