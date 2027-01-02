@@ -1,9 +1,9 @@
 {
-  "versionCode": 83900,
-  "versionName": "8.39.0",
-  "sha256": "0fedafd7a006dfed438cb9af22da02ccd13c8747ed31e100c55298d0233b049d",
-  "taille": 48766246,
+  "versionCode": 83901,
+  "versionName": "8.39.1",
+  "sha256": "a321490a1af711c6d9b5ec546e40e6f250cc4e0defee76ebbcaddb8a6ffc2a80",
+  "taille": 48748410,
   "nouveautes": [
-    "Le noir et blanc est retiré : il demandait des étapes techniques. Si tu l'avais, tes couleurs reviennent d'elles-mêmes"
+    "Le voile rouge du soir ne touche plus à l'éclairage de nuit d'Android : s'il l'avait allumé, il le rend tel quel"
   ]
 }
